@@ -1,0 +1,38 @@
+{
+  "_note": "Mau tai tao ban v4 (Mot ngay cua toi - Yamaha PG-1). Doi duong dan footage/ va music cho dung may ban.",
+  "music": "footage/music.mp4",
+  "music_offset": 0,
+  "output": "out/pg1_day_in_life.mp4",
+  "grade": "moody",
+  "brand": {"primary": "#D9F22B", "ink": "#111111", "accent": "#E2251B", "light": "#FFFFFF"},
+  "segments": [
+    {"src": "footage/selfie_showroom.mp4", "in": 0.2,  "units": 1.5,  "fx": ["punch"], "role": "hook"},
+    {"src": "footage/facade.mp4",          "in": 0.2,  "units": 0.5,  "fx": ["push"],  "role": "context"},
+    {"src": "footage/facade_bikes.mp4",    "in": 2.0,  "units": 0.5,  "fx": ["push"],  "role": "context"},
+    {"src": "footage/office.mp4",          "in": 0.8,  "units": 0.5,  "grade": "light", "role": "work"},
+    {"src": "footage/office.mp4",          "in": 3.64, "units": 0.5,  "grade": "light", "role": "work"},
+    {"src": "footage/office.mp4",          "in": 7.08, "units": 0.5,  "grade": "light", "role": "work"},
+    {"src": "footage/office.mp4",          "in": 13.5, "units": 0.5,  "grade": "light", "fx": ["whip_out"], "role": "work"},
+    {"src": "footage/pg1_stage.mp4",       "in": 2.6,  "units": 0.5,  "fx": ["whip_in", "push"], "role": "product"},
+    {"src": "footage/pg1_a.mp4",           "in": 2.0,  "units": 0.25, "fx": ["flash"], "role": "hype"},
+    {"src": "footage/pg1_b.mp4",           "in": 4.0,  "units": 0.25, "fx": ["flash"], "role": "hype"},
+    {"src": "footage/pg1_wheel.mp4",       "in": 1.0,  "units": 0.25, "fx": ["flash"], "role": "hype"},
+    {"src": "footage/pg1_bar.mp4",         "in": 2.0,  "units": 0.25, "fx": ["flash"], "role": "hype"},
+    {"src": "footage/pg1_tank.mp4",        "in": 2.0,  "units": 0.25, "fx": ["flash"], "role": "hype"},
+    {"src": "footage/pg1_rear.mp4",        "in": 1.0,  "units": 0.25, "fx": ["flash"], "role": "hype"},
+    {"src": "footage/pg1_crowd.mp4",       "in": 2.0,  "units": 0.25, "fx": ["flash"], "role": "hype"},
+    {"src": "footage/pg1_front.mp4",       "in": 0.3,  "units": 0.25, "fx": ["flash"], "role": "hype"},
+    {"src": "footage/pg1_side.mp4",        "in": 3.0,  "units": 0.5,  "role": "product"},
+    {"src": "footage/pg1_light_adv.mp4",   "in": 2.0,  "units": 0.5,  "fx": ["push", "whip_out"], "role": "product"},
+    {"src": "footage/office.mp4",          "in": 17.3, "units": 1,    "grade": "light", "fx": ["whip_in"], "role": "breath"},
+    {"src": "footage/office.mp4",          "in": 26.5, "units": 0.5,  "grade": "light", "role": "breath"},
+    {"src": "footage/selfie_showroom.mp4", "in": 4.0,  "units": 3,    "fx": ["dip_in", "fade_out"], "role": "cta"}
+  ],
+  "texts": [
+    {"type": "stack", "lines": ["Một ngày của tôi", "Tại Yamaha Town Hoàng Kim 10"], "size": 88, "segs": [0, 0], "y": 1280},
+    {"type": "tape", "label": "PG-1", "angle": 28, "segs": [8, 15], "y": 380, "x": -420, "drift": 60},
+    {"type": "tape", "label": "NEW PG-1", "angle": -22, "segs": [8, 15], "y": 1180, "x": -380, "drift": -60, "delay": 0.4},
+    {"type": "logo", "text": "PG-1", "sub": "Sự kiện ra mắt", "segs": [8, 15], "y": 820, "x": 150, "from": 1200, "delay": 0},
+    {"type": "stack", "lines": ["Ghé Yamaha Town", "Hoàng Kim 10", "Trải nghiệm PG-1 ngay tại showroom"], "main_lines": 2, "size": 70, "sub_size": 36, "segs": [20, 20], "y": 1190, "delay": 0.25, "end_early": 0.25}
+  ]
+}

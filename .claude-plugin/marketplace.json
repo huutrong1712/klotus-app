@@ -1,0 +1,17 @@
+{
+  "name": "klotus-plugins",
+  "owner": {
+    "name": "klotus-app"
+  },
+  "metadata": {
+    "description": "Plugin Claude Code nội bộ cho marketing và sản xuất nội dung."
+  },
+  "plugins": [
+    {
+      "name": "video-edit-studio",
+      "source": "./plugins/video-edit-studio",
+      "description": "Dựng clip ngắn theo công thức Beat Story: Day-in-the-life + hype montage sản phẩm, cắt khớp nhịp nhạc.",
+      "version": "1.0.0"
+    }
+  ]
+}

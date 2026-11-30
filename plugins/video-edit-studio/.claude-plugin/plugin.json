@@ -1,0 +1,7 @@
+{
+  "name": "video-edit-studio",
+  "version": "1.0.0",
+  "description": "Dựng video ngắn 9:16 (TikTok/Reels/Shorts) bằng ffmpeg: phân tích footage, dò nhịp nhạc, cắt theo beat, chỉnh màu moody, chữ theo nhận diện thương hiệu. Skill chính: beat-story-edit.",
+  "author": {"name": "klotus-app"},
+  "keywords": ["video", "edit", "tiktok", "reels", "beat-sync", "ffmpeg", "vietnamese"]
+}
