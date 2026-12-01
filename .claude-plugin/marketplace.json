@@ -10,8 +10,8 @@
     {
       "name": "video-edit-studio",
       "source": "./plugins/video-edit-studio",
-      "description": "Dựng clip ngắn theo công thức Beat Story: Day-in-the-life + hype montage sản phẩm, cắt khớp nhịp nhạc.",
-      "version": "1.0.0"
+      "description": "Dựng clip ngắn theo 3 công thức: Beat Story, Showroom Cool Reveal, Red Punch Showcase.",
+      "version": "1.1.0"
     }
   ]
 }

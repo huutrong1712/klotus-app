@@ -1,0 +1,26 @@
+{
+  "_note": "Cong thuc Showroom Cool Reveal ap len footage PG-1. Doi duong dan footage/ cho dung may ban.",
+  "music": "footage/music_cool.mp4",
+  "unit_beats": 2,
+  "output": "out/pg1_cool_reveal.mp4",
+  "grade": "clean_cool",
+  "segments": [
+    {"src": "footage/pg1_a.mp4",         "in": 0.5, "units": 1.5, "fx": ["slide_right", "flash_out"], "role": "hero + ten hang"},
+    {"src": "footage/pg1_b.mp4",         "in": 2.0, "units": 2,   "fx": ["flash_in", "push_slow", "dip_out"], "role": "hero cận + ten mau"},
+    {"src": "footage/pg1_bar.mp4",       "in": 0.5, "units": 3,   "fx": ["dip_in_fast", "slide_left", "dip_out"], "role": "chi tiet"},
+    {"src": "footage/pg1_tank.mp4",      "in": 1.0, "units": 3,   "fx": ["dip_in_fast", "slide_right", "dip_out"], "role": "chi tiet"},
+    {"src": "footage/pg1_wheel.mp4",     "in": 0.5, "units": 3,   "fx": ["dip_in_fast", "push_slow", "dip_out"], "role": "chi tiet"},
+    {"src": "footage/pg1_rear.mp4",      "in": 0.5, "units": 3,   "fx": ["dip_in_fast", "slide_left", "dip_out"], "role": "chi tiet"},
+    {"src": "footage/pg1_side.mp4",      "in": 2.0, "units": 3,   "fx": ["dip_in_fast", "dip_out"], "role": "chi tiet"},
+    {"src": "footage/pg1_light_adv.mp4", "in": 1.0, "units": 4,   "fx": ["dip_in_fast", "pull_slow", "fade_out"], "role": "hero ket"}
+  ],
+  "texts": [
+    {"type": "title", "segs": [0, 0], "y": 250, "delay": 0.1, "out": 0.15,
+     "lines": [{"text": "Yamaha", "style": "wide", "size": 60, "tracking": 0.32, "anim": "type", "char_sec": 0.08}]},
+    {"type": "title", "segs": [1, 1], "y": 230, "delay": 0.05,
+     "lines": [{"text": "Yamaha", "style": "wide", "size": 60, "tracking": 0.32, "anim": "fade"},
+               {"text": "PG-1", "style": "heavy_italic", "size": 130, "color": "#E2251B", "anim": "wipe", "align": "right", "delay": 0.25, "dx": -40}]},
+    {"type": "title", "segs": [7, 7], "y": 250, "delay": 0.8, "end_early": 0.5,
+     "lines": [{"text": "Yamaha Town Hoàng Kim 10", "style": "wide", "size": 44, "tracking": 0.18, "anim": "type", "char_sec": 0.05}]}
+  ]
+}
